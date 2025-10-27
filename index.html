@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Alfian</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="loader-content">
+                <h2>Loading...</h2>
+                <div class="loader-bar">
+                    <div class="loader-progress"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo">
+                MyPortofolio
+            </div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="nav-menu">
+                <li><a href="#home" onclick="closeMenu()">HOME</a></li>
+                <li><a href="#materi" onclick="closeMenu()">MATERI</a></li>
+                <li><a href="#about" onclick="closeMenu()">ABOUT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <script>
+        function toggleMenu() {
+            const navMenu = document.getElementById('nav-menu');
+            navMenu.classList.toggle('active');
+        }
+        
+        function closeMenu() {
+            const navMenu = document.getElementById('nav-menu');
+            navMenu.classList.remove('active');
+        }
+
+        // Loading Screen
+        window.addEventListener('load', function() {
+            const loadingScreen = document.getElementById('loading-screen');
+            setTimeout(function() {
+                loadingScreen.style.opacity = '0';
+                setTimeout(function() {
+                    loadingScreen.style.display = 'none';
+                }, 500);
+            }, 1000);
+        });
+    </script>
+
+    <main>
+
+        <section id="home">
+            <div class="home-content">
+                <img src="asset/alfian.png" alt="Foto Profil Anda" class="profile-pic">
+                <div class="text-content">
+                    <h1>HI! I AM <strong>Alfian Abdul Basit</strong></h1>
+                    <p>
+                        <br>I'm a student passionate about learning and
+                        creating new things.<br>I created this website to complete a requirement for passing the "monitor" task.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section id="materi">
+            <br>
+            <br>
+            <h3>5 Poin SAKTI Teknik Informatika</h3>
+            <div class="parent">
+                <div class="div1">
+                    <h2>SOLID</h2>
+                    Dalam kehidupan berorganisasi, kata "solid" memiliki makna yang jauh lebih dalam dari sekadar
+                    definisi harfiahnya sebagai sesuatu yang kuat atau kokoh. Dalam konteks ini, "solid" merujuk pada kondisi sebuah tim atau
+                    organisasi yang memiliki kekompakan, kesatuan, dan ketangguhan yang tinggi dalam segala aspek.
+
+                    Sebuah organisasi yang solid ditandai oleh hubungan internal yang kuat, di mana setiap anggotanya saling mendukung dan bekerja
+                    sama secara harmonis untuk mencapai tujuan bersama. Ini bukan hanya tentang tidak adanya konflik, tetapi lebih kepada kemampuan
+                    untuk mengelola perbedaan pendapat secara konstruktif dan tetap bersatu
+                </div>
+                <div class="div2">
+                    <h2>AKTIF</h2>
+                    Dalam kehidupan berorganisasi, "aktif" adalah sebuah kata yang memiliki makna jauh lebih dalam
+                    daripada sekadar tercatatnya nama dalam daftar keanggotaan. Menjadi anggota aktif berarti menjadi motor penggerak, sumber ide,
+                    dan tenaga yang berkontribusi secara nyata terhadap pencapaian tujuan bersama organisasi. Keaktifan ini mencakup keterlibatan secara fisik,
+                    intelektual, mental, hingga emosional.
+
+                    Pada intinya, seorang anggota yang aktif tidak hanya hadir secara pasif, tetapi secara proaktif melibatkan diri dalam setiap dinamika
+                    organisasi. Mereka adalah individu yang memberikan sumbangsih pemikiran, tenaga, dan waktu untuk kemajuan organisasi.</div>
+                <div class="div3">
+                    <h2>KREATIF</h2>
+                    Jika "aktif" adalah mesin yang membuat organisasi berjalan, maka "kreatif" adalah bahan bakar inovatif yang membawanya
+                    ke tujuan-tujuan baru yang tak terduga. Dalam kehidupan berorganisasi, kreatif berarti kemampuan untuk berpikir di luar kebiasaan (thinking outside the box),
+                    menghasilkan ide-ide baru, dan menemukan solusi unik untuk tantangan yang ada.
+
+                    Seorang anggota yang kreatif tidak hanya menjalankan tugas yang diberikan, tetapi juga terus-menerus bertanya, "Bagaimana cara kita melakukan ini
+                    dengan lebih baik, lebih efisien, atau lebih menarik?" Kreativitas mengubah organisasi dari sekadar entitas yang menjalankan program kerja menjadi
+                    sebuah inkubator ide yang dinamis dan adaptif</div>
+                <div class="div4">
+                    <h2>TRANSFORMATIF</h2>
+                    "transformatif" adalah perubahan fundamental yang mengubah esensi, cara kerja, dan tujuan sebuah organisasi
+                    secara mendalam dan permanen. Ini bukan sekadar perbaikan atau penambahan; ini adalah sebuah metamorfosis.
+
+                    Dalam kehidupan berorganisasi, menjadi transformatif berarti tidak hanya menjalankan atau memperbaiki sistem yang ada, tetapi juga berani
+                    mempertanyakan, membongkar, dan membangun kembali sistem tersebut agar lebih relevan, berdampak, dan berkelanjutan. Tindakan transformatif
+                    mengubah arah dan takdir organisasi itu sendiri.</div>
+                <div class="div5">
+                    <h2>ISLAMI</h2>
+                    Dalam konteks kehidupan berorganisasi, kata "islami" jauh melampaui sekadar label, nama, atau atribut formal.
+                    Menjadi organisasi yang "islami" berarti menjadikan nilai-nilai, prinsip, dan etika (akhlak) Islam sebagai jiwa dan panduan utama dalam
+                    setiap aspeknya—mulai dari niat pendirian, visi, kepemimpinan, cara kerja, hingga penyelesaian masalah.
+
+                    Ini adalah sebuah kerangka kerja holistik yang memastikan bahwa keaktifan, kreativitas, dan bahkan transformasi yang dilakukan senantiasa
+                    berada dalam koridor untuk mencapai kebaikan (maslahah) dan keridaan Allah SWT.</div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h3>Biodata Singkat</h3>
+            <ul>
+                    <li>Nama : Alfian Abdul Basit</li>
+                    <li>Tempat, Tanggal Lahir : Sukabumi, 19 Desember 2005</li>
+                    <li>Alamat : Kp. Cipamokolan Rt/Rw 013/005 Ds. Ciapmingkis Kec. Cidolog Kab. Sukabumi 43184</li>
+                    <li>No. HP : 081573582236</li>
+                    <li>Email : alfianabdulbasit@gmail.con</li>
+                  </ul>
+          
+                  <h2>Pendidikan</h2>
+                  <ul>
+                    <li>Nama Sekolah Dasar : SDN Puncakbatu</li>
+                    <li>Nama SMP : MTsN 2 Sukabumi</li>
+                    <li>Nama SMA : MAN 2 Cianjur</li>
+                    <li>UNIV/Program Studi : UIN Sunan Gunung Djati/Teknik Informatika</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Alfian Abdul Basit.</p>
+    </footer>
+
+</body>
+
+</html>
