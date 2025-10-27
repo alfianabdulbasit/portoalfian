@@ -144,13 +144,13 @@ nav ul li a:hover {
 /* --- 2. Pengaturan Section (Konten Halaman) --- */
 section {
     /* Memberi jarak di dalam konten */
-    padding: 60px 5%; /* 60px atas/bawah, 5% kiri/kanan */
+    padding: 100px 5%; /* 60px atas/bawah, 5% kiri/kanan */
     
     /* Membuat setiap section minimal setinggi layar */
     min-height: 90vh; 
     
     /* Memberi batas tipis antar section */
-    border-bottom: 1px solid #000000;
+    border-bottom: 5px solid #000000;
 }
 
 /* Memberi warna latar berbeda agar terlihat jelas */
@@ -261,6 +261,26 @@ h4 {
     font-size: 30px;
 }
 
+/* Responsive font size untuk list di About */
+@media screen and (max-width: 1024px) {
+    #about ul {
+        font-size: 26px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #about ul {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #about ul {
+        font-size: 16px;
+        margin-left: 15px;
+    }
+}
+
 
 
 /* --- 3. Footer --- */
@@ -276,8 +296,8 @@ footer {
 /* Tablet (maksimal 1024px) */
 @media screen and (max-width: 1024px) {
     .profile-pic {
-        width: 500px;
-        height: 500px;
+        width: 800px;
+        height: 800px;
     }
     
     .home-content h1 {
